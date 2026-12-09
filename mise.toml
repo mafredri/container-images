@@ -3,18 +3,18 @@
 [tools]
 "aqua:gitleaks/gitleaks" = "8.30.1"
 "aqua:google/yamlfmt" = "0.21.0"
-"aqua:hadolint/hadolint" = "2.15.1"
+"aqua:hadolint/hadolint" = "2.16.1"
 # shfmt
-"aqua:mvdan/sh" = "3.14.1"
+"aqua:mvdan/sh" = "3.15.0"
 actionlint = "1.7.12"
 # Keep at or above the go directive in images/rdap-fi-proxy/go.mod.
-go = "1.27.3"
-node = "26.13.0"
+go = "1.27.5"
+node = "26.15.0"
 # @yarnpkg/libzip 3.2.2 was published by hand without the provenance
 # attestation that 3.2.0 and 3.2.1 have, which mise's npm trust policy rejects.
 # Its gitHead matches the upstream @yarnpkg/libzip/3.2.2 tag.
-"npm:renovate" = { version = "44.222.4", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
-shellcheck = "0.11.0"
+"npm:renovate" = { version = "44.264.1", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
+shellcheck = "0.12.0"
 
 [env]
 # Fail instead of downloading another Go when go.mod asks for a newer one.
